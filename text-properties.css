@@ -1,0 +1,30 @@
+#One {
+    font-weight: normal;
+}
+
+
+#Two {
+    font-weight: bold;
+}
+
+
+#Three {
+    font-weight: 900;
+}
+
+
+#Four {
+    font-weight: lighter;
+}
+
+
+#First {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+#Second {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
